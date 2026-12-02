@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Review Submitted – WDD 131 – Chukwunonso</title>
+  <meta name="description" content="Confirmation page for the WDD 131 product review form by Chukwunonso, showing your review and how many reviews have been completed.">
+  <meta name="author" content="Chukwunonso">
+  <link rel="icon" href="images/logo.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/form.css">
+  <script src="scripts/products.js" defer></script>
+  <script src="scripts/review.js" defer></script>
+  <script src="scripts/getdates.js" defer></script>
+</head>
+<body>
+  <header>
+    <span class="site-title">Product Review</span>
+  </header>
+  <main>
+    <h1>Thank You for Your Review!</h1>
+    <section class="confirmation">
+      <p id="message">Here is what you submitted:</p>
+      <dl id="summary"></dl>
+      <p class="count">Reviews completed on this device: <strong id="review-count">0</strong></p>
+      <a class="button" href="form.html">Write another review</a>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; <span id="currentyear"></span> | Chukwunonso | Nigeria</p>
+    <p id="lastModified"></p>
+  </footer>
+</body>
+</html>
