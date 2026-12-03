@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plan a Trip – Explore Nigeria</title>
+  <meta name="description" content="Tell Explore Nigeria which place you want to visit, when you plan to go and what you enjoy, and keep your trip idea.">
+  <meta name="author" content="Chukwunonso">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Source+Sans+3:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="images/logo.svg" alt="" width="48" height="48">
+      <span>Explore Nigeria</span>
+    </a>
+    <button id="menu-button" type="button" aria-expanded="false" aria-controls="nav-list">Menu</button>
+    <nav aria-label="Main navigation">
+      <ul id="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="plan-trip.html">Plan a Trip</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Plan a Trip</h1>
+    <p>Share your trip idea below. It is saved on this device so you can come back to it.</p>
+    <form id="plan-form" action="thanks.html" method="get">
+      <p class="note"><span aria-hidden="true">*</span> Required field</p>
+
+      <div class="field">
+        <label for="fullname">Your name <span aria-hidden="true">*</span></label>
+        <input type="text" id="fullname" name="fullname" autocomplete="name" required minlength="2">
+      </div>
+
+      <div class="field">
+        <label for="email">Email address <span aria-hidden="true">*</span></label>
+        <input type="email" id="email" name="email" autocomplete="email" required>
+      </div>
+
+      <div class="field">
+        <label for="place">Place you want to visit <span aria-hidden="true">*</span></label>
+        <select id="place" name="place" required>
+          <option value="" disabled selected>Select a place ...</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="travel-date">Planned travel date <span aria-hidden="true">*</span></label>
+        <input type="date" id="travel-date" name="travel-date" required>
+        <p id="date-message" class="error" role="alert"></p>
+      </div>
+
+      <div class="field">
+        <label for="travelers">Number of travelers <span aria-hidden="true">*</span></label>
+        <input type="number" id="travelers" name="travelers" min="1" max="30" value="1" required>
+      </div>
+
+      <fieldset class="field">
+        <legend>What do you enjoy?</legend>
+        <label><input type="checkbox" name="interest" value="Photography"> Photography</label>
+        <label><input type="checkbox" name="interest" value="Hiking"> Hiking</label>
+        <label><input type="checkbox" name="interest" value="Wildlife"> Wildlife</label>
+        <label><input type="checkbox" name="interest" value="History and culture"> History and culture</label>
+      </fieldset>
+
+      <div class="field">
+        <label for="notes">Anything else we should know?</label>
+        <textarea id="notes" name="notes" rows="4" maxlength="300"></textarea>
+      </div>
+
+      <button type="submit" class="button">Save my trip idea</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="currentyear"></span> Chukwunonso | Nigeria</p>
+    <p><a href="references.html">References</a></p>
+    <p id="lastModified"></p>
+  </footer>
+  <script src="scripts/destinations-data.js" defer></script>
+  <script src="scripts/site.js" defer></script>
+  <script src="scripts/plan.js" defer></script>
+</body>
+</html>

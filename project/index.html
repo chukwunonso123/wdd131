@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Nigeria – Beautiful Places to Visit</title>
+  <meta name="description" content="Explore Nigeria shows waterfalls, mountains, parks and cultural sites to visit across Nigeria, with facts and a trip planner.">
+  <meta name="author" content="Chukwunonso">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Source+Sans+3:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="images/logo.svg" alt="" width="48" height="48">
+      <span>Explore Nigeria</span>
+    </a>
+    <button id="menu-button" type="button" aria-expanded="false" aria-controls="nav-list">Menu</button>
+    <nav aria-label="Main navigation">
+      <ul id="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="plan-trip.html">Plan a Trip</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <img src="images/hero.svg" alt="Green mountains and a bright sun over a Nigerian landscape" width="1200" height="500" fetchpriority="high">
+      <div class="hero-text">
+        <h1>Discover the beauty of Nigeria</h1>
+        <p>From roaring waterfalls to sacred forests, find your next trip.</p>
+        <a class="button" href="destinations.html">Browse destinations</a>
+      </div>
+    </section>
+
+    <section aria-labelledby="featured-heading">
+      <h2 id="featured-heading">Featured destinations</h2>
+      <p class="meta">Places saved to your list: <strong id="saved-count">0</strong></p>
+      <div id="featured" class="grid"></div>
+    </section>
+
+    <section class="factbox" aria-labelledby="fact-heading">
+      <h2 id="fact-heading">Fact of the day</h2>
+      <p id="fact-text"></p>
+      <button type="button" id="new-fact">Show another fact</button>
+    </section>
+
+    <section aria-labelledby="browse-heading">
+      <h2 id="browse-heading">Browse by category</h2>
+      <ul class="chips">
+        <li><a href="destinations.html">Waterfalls</a></li>
+        <li><a href="destinations.html">Mountains</a></li>
+        <li><a href="destinations.html">Parks</a></li>
+        <li><a href="destinations.html">Culture</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="currentyear"></span> Chukwunonso | Nigeria</p>
+    <p><a href="references.html">References</a></p>
+    <p id="lastModified"></p>
+  </footer>
+  <script src="scripts/destinations-data.js" defer></script>
+  <script src="scripts/favorites.js" defer></script>
+  <script src="scripts/site.js" defer></script>
+  <script src="scripts/home.js" defer></script>
+</body>
+</html>

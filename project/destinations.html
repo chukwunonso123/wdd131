@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destinations – Explore Nigeria</title>
+  <meta name="description" content="Browse waterfalls, mountains, parks and cultural sites in Nigeria. Filter by category, search by name and save favorites.">
+  <meta name="author" content="Chukwunonso">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Source+Sans+3:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="images/logo.svg" alt="" width="48" height="48">
+      <span>Explore Nigeria</span>
+    </a>
+    <button id="menu-button" type="button" aria-expanded="false" aria-controls="nav-list">Menu</button>
+    <nav aria-label="Main navigation">
+      <ul id="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="plan-trip.html">Plan a Trip</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Destinations</h1>
+    <p>Choose a category or search by place name or state, then save the places you want to visit. Your list stays on this device. You have saved <strong id="saved-count">0</strong> so far.</p>
+
+    <div class="filters" role="group" aria-label="Filter by category">
+      <button type="button" data-category="all" aria-pressed="true">All places</button>
+      <button type="button" data-category="waterfalls" aria-pressed="false">Waterfalls</button>
+      <button type="button" data-category="mountains" aria-pressed="false">Mountains</button>
+      <button type="button" data-category="parks" aria-pressed="false">Parks</button>
+      <button type="button" data-category="culture" aria-pressed="false">Culture</button>
+    </div>
+
+    <div class="search">
+      <label for="search">Search by name or state</label>
+      <input type="search" id="search" name="search" autocomplete="off">
+    </div>
+    <p id="status" role="status" aria-live="polite"></p>
+    <div id="grid" class="grid"></div>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="currentyear"></span> Chukwunonso | Nigeria</p>
+    <p><a href="references.html">References</a></p>
+    <p id="lastModified"></p>
+  </footer>
+  <script src="scripts/destinations-data.js" defer></script>
+  <script src="scripts/favorites.js" defer></script>
+  <script src="scripts/site.js" defer></script>
+  <script src="scripts/destinations.js" defer></script>
+</body>
+</html>

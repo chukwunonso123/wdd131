@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trip Idea Saved – Explore Nigeria</title>
+  <meta name="description" content="Confirmation page for Explore Nigeria showing the trip idea you saved and how many trip ideas are stored on this device.">
+  <meta name="author" content="Chukwunonso">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Source+Sans+3:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="images/logo.svg" alt="" width="48" height="48">
+      <span>Explore Nigeria</span>
+    </a>
+    <button id="menu-button" type="button" aria-expanded="false" aria-controls="nav-list">Menu</button>
+    <nav aria-label="Main navigation">
+      <ul id="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="plan-trip.html">Plan a Trip</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Trip idea saved</h1>
+    <p id="message" role="status"></p>
+    <dl id="summary"></dl>
+    <p>Trip ideas saved on this device: <strong id="trip-count">0</strong></p>
+    <p><a class="button" href="destinations.html">Keep exploring</a></p>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="currentyear"></span> Chukwunonso | Nigeria</p>
+    <p><a href="references.html">References</a></p>
+    <p id="lastModified"></p>
+  </footer>
+  <script src="scripts/destinations-data.js" defer></script>
+  <script src="scripts/site.js" defer></script>
+  <script src="scripts/thanks.js" defer></script>
+</body>
+</html>
